@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+.streamlit/
+
+extrato.csv
+*.xlsx
+graficos/
+
+.DS_Store
+Thumbs.db
